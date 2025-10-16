@@ -1,0 +1,104 @@
+body {
+    background-image: url("../images/img.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+    font-family: Arial, sans-serif;
+    color: white;
+    margin: 0;
+    padding: 0;
+}
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+.head1 {
+    text-align: center;
+    margin-top: 80px;
+    font-size: 2em;
+    letter-spacing: 1px;
+}
+
+
+.div-1 {
+    background-color: rgba(10, 13, 23, 0.7);
+    width: 400px;
+    padding: 40px;
+    padding-right: 10px;
+    border-radius: 16px;
+    margin: 40px auto;
+    margin-left: 100px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+}
+
+.div-1 h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    font-weight: 500;
+}
+
+
+.div-1 input[type="text"],
+.div-1 input[type="email"],
+.div-1 input[type="password"] {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0 20px;
+    border: none;
+    border-radius: 8px;
+    font-size: 1em;
+}
+
+/* Gender section */
+.gender-options {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.gender-options label {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 0.95em;
+}
+
+
+input[type="checkbox"],
+input[type="radio"] {
+    accent-color: #004CFF;
+    transform: scale(1.2);
+    cursor: pointer;
+}
+
+
+.terms {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 25px;
+    font-size: 0.9em;
+}
+
+
+.div-1 button {
+    width: 100%;
+    padding: 12px;
+    background-color: #004CFF;
+    border: none;
+    border-radius: 8px;
+    color: white;
+    font-size: 1em;
+    cursor: pointer;
+    /* transition: background 0.3s ease; */
+}
+
+.div-1 button:hover {
+    background-color: #0033cc;
+}
